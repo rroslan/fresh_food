@@ -35,3 +35,5 @@ fresh_food-*.tar
 npm-debug.log
 /assets/node_modules/
 
+.env
+
